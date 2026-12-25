@@ -1,9 +1,9 @@
 {
  "app_id": "craft-desktop",
- "version": "0.19.83",
- "zip": "https://raw.githubusercontent.com/DurandCuir/Craft/main/maj/Craft_Partage_v0.19.83.zip",
- "taille": 23201826,
- "sha256": "ff38fe96c75038aa3bef810b07328fdb42e4d3d98b1da3694bcc0a86da2f99fd",
+ "version": "0.19.84",
+ "zip": "https://raw.githubusercontent.com/DurandCuir/Craft/main/maj/Craft_Partage_v0.19.84.zip",
+ "taille": 23228424,
+ "sha256": "bd03bd6feb60f8504e064d5ec844257a8ad17efa137da4ffec43765d2594d7f6",
  "publiee": "2026-12-25",
- "signature": "tvWF5OoB8RzYD2FzkmP0zKBPEOx8o_R4FiwCMWaDl7kPL0ziimoqVeePNRiD1D5Kg457Z5YFnqhafH1M4f5cAA"
+ "signature": "UHkM2DvpMboNgzf8dGD54-UfcMr-pHJffeY2_OUOJtR8f66771Qit7ersCUBL5JgFY279v-KqSNcCpxZPugDDw"
 }
